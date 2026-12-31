@@ -89,12 +89,12 @@ In order to [build and serve your site locally](#Build-and-serve-your-site-local
 ```bash
 # https://github.com/academicpages/academicpages.github.io/tree/master
 brew install ruby
-# # add following instruction in ~/.zshrc
-# export PATH="$(/opt/homebrew/opt/ruby/bin/ruby -e 'print Gem.user_dir')/bin:$PATH"
 brew install node
 gem install bundler
+gem install json
 bundle install
 
+# * older build instruction, no functional
 # brew install rbenv ruby-build
 # export PATH="$(/opt/homebrew/opt/ruby/bin/ruby -e 'print Gem.user_dir')/bin:$PATH"
 # rbenv init
@@ -106,6 +106,16 @@ bundle install
 # # bundle add webrick
 # gem install http_parser
 # gem install webrick
+
+
+# docker version (does not seem to work either)
+# install docker installer: docs.docker.com/compose/install/
+# start the application
+# reference: https://stackoverflow.com/questions/67642620/docker-credential-desktop-not-installed-or-not-available-in-path
+sudo chown -R $(id -u):$(id -g) $HOME/.docker
+# Check your ~/.docker/config.json and replace "credsStore" with "credStore"
+chmod -R 777 .
+docker compose up
 ```
 
 - Part of the output should look like
