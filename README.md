@@ -87,14 +87,25 @@ In order to [build and serve your site locally](#Build-and-serve-your-site-local
 
 
 ```bash
-brew install rbenv ruby-build
-rbenv init
-gem install jekyll bundler
-gem install racc
-gem update --system
-gem uninstall ffi
-gem install ffi --platform=ruby  
-bundle add webrick
+# https://github.com/academicpages/academicpages.github.io/tree/master
+brew install ruby
+# # add following instruction in ~/.zshrc
+# export PATH="$(/opt/homebrew/opt/ruby/bin/ruby -e 'print Gem.user_dir')/bin:$PATH"
+brew install node
+gem install bundler
+bundle install
+
+# brew install rbenv ruby-build
+# export PATH="$(/opt/homebrew/opt/ruby/bin/ruby -e 'print Gem.user_dir')/bin:$PATH"
+# rbenv init
+# gem update --system
+# gem uninstall ffi
+# gem install ffi --platform=ruby  
+# gem install bundler jekyll
+# gem install racc
+# # bundle add webrick
+# gem install http_parser
+# gem install webrick
 ```
 
 - Part of the output should look like

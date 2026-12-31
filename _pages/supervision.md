@@ -11,15 +11,15 @@ toc_sticky: true
 
 ## PhD students
 
-- **François Roussel**, 2025--2028 (co-supervised with Jenny Sorce, ongoing): *Bayesian estimate of Galaxy cluster masses for improved cosmological parameter inference*
-- **Nicolas Goeman**, 2024--2027 (co-supervised with Pierre Chainais, ongoing): *Distributed MCMC algorithms for astronomy and cosmology*
-- **[Maxime Bouton](https://maxime-bouton.github.io/)**, 23/20/2022--31/12/2025 (co-supervised with Pierre Chainais): [*Distributed Plug-and-Play MCMC algorithms for high-dimensional Bayesian inference*](https://theses.fr/2025CLIL0034), defended on 09/12/2025.
+- **[François Roussel](https://FrancoisRoussel.github.io/)**, 24/11/2025--2028 (co-supervised with Jenny Sorce, ongoing): *Bayesian estimate of Galaxy cluster masses for improved cosmological parameter inference*
+- **[Nicolas Goeman](https://nicolas-goeman.github.io/)**, 12/2024--2027 (co-supervised with Pierre Chainais, ongoing): *Distributed MCMC algorithms for astronomy and cosmology*
+- **[Maxime Bouton](https://maxime-bouton.github.io/)**, 23/10/2022--31/12/2025 (co-supervised with Pierre Chainais): [*Distributed Plug-and-Play MCMC algorithms for high-dimensional Bayesian inference*](https://theses.fr/2025CLIL0034), defended on 09/12/2025.
 - **[Pierre Palud](https://pierrepalud.github.io/)**, 2020--2023 (co-supervised with Pierre Chainais, Franck LePetit and Emeric Bron): [*Sampling methods for statistical inference of non-linear inverse problems : spatial distribution of physico-chemical properties of the interstellar medium*](https://theses.fr/2023CLIL0038), defended on 07/12/2023.
 
 ## Post-docs
 
 - **[Jean Prost](https://jprost76.github.io/)**, 25/03/2024--31/08/2025 (co-supervised with Jenny Sorce, Pierre Chainais): *Bayesian inference for cosmology: Inferring initial conditions of the local cosmic web*
-- **Yusuf Yigit Pilavci**, 07/2023--17/07/2025 (co-supervised with Pierre Chainais, Jérémie Boulanger): *Polarization priors for bivariate signal reconstruction - Application to graviational waves.*
+- **[Yusuf Yigit Pilavci](https://y2p.github.io/)**, 07/2023--17/07/2025 (co-supervised with Pierre Chainais, Jérémie Boulanger): *Polarization priors for bivariate signal reconstruction - Application to graviational waves.*
 
 ## Engineers
 
