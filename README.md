@@ -114,6 +114,7 @@ bundle install
 # reference: https://stackoverflow.com/questions/67642620/docker-credential-desktop-not-installed-or-not-available-in-path
 sudo chown -R $(id -u):$(id -g) $HOME/.docker
 # Check your ~/.docker/config.json and replace "credsStore" with "credStore"
+# to open project in a container, run it from docker desktop, and select "Dev container > attach to running container"
 chmod -R 777 .
 docker compose up
 ```
